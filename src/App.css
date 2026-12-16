@@ -33,6 +33,11 @@
 .slide-copy>.photo-credit{margin:16px 0 0}
 .slider-stage{touch-action:pan-y}
 
+.foot{font-size:13px}
+.foot .wrap{gap:24px}
+.footer-contact{flex:1;justify-content:space-evenly;gap:24px}
+@media(max-width:520px){.foot .wrap{gap:12px}.footer-contact{width:100%;justify-content:space-between;gap:12px}}
+
 /* Spacing guidance adapted from unslop by Damir Sokolovsky (@heydamir), CC BY 4.0. */
-.selection-layout{grid-template-columns:1fr}.side-summary{position:static;grid-column:1/-1}
-@media(max-width:820px){.side-summary{grid-row:auto}}
+.selection-layout{grid-template-columns:1fr}.selection-layout>div:first-child{display:contents}.room-options{grid-row:1}.side-summary{position:static;grid-column:1/-1;grid-row:2}.floors{grid-row:3}.selection-layout>.summary-note{grid-row:4}
+@media(max-width:820px){.side-summary{grid-row:2}}
