@@ -34,3 +34,5 @@
 .slider-stage{touch-action:pan-y}
 
 /* Spacing guidance adapted from unslop by Damir Sokolovsky (@heydamir), CC BY 4.0. */
+.selection-layout{grid-template-columns:1fr}.side-summary{position:static;grid-column:1/-1}
+@media(max-width:820px){.side-summary{grid-row:auto}}
